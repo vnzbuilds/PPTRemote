@@ -19,7 +19,7 @@ Hosts a local page on port **8765** (`http://<your-pc-ip>:8765`) and talks to Po
 
 ## Download
 
-Grab the latest Windows build from **[Releases](https://github.com/vincentperezzz/PPTRemote/releases)**.
+Grab the latest Windows build from **[Releases](https://github.com/vnzbuilds/PPTRemote/releases)**.
 
 One file. Double-click `PptRemote.exe`. Windows does not need a separate .NET install.
 
